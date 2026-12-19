@@ -1,0 +1,81 @@
+.rest-banner {
+  border: 2px solid #411784;
+  border-radius: 16px;
+  padding: 24px;
+  background: #ffffff;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.rest-banner h1 {
+  font-size: 22px;
+}
+
+.rest-card {
+  border: 2px solid #411784;
+  border-radius: 16px;
+  padding: 16px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.menu-item {
+  display: flex;
+  gap: 16px;
+  border: 2px solid #411784;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.menu-item_img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.menu-item_info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.menu-item_info h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.menu-item_info p {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.menu-item_price {
+  font-weight: 700;
+  color: #1f1a2e;
+}
+
+.menu-item_actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.menu-item_btn {
+  width: 40px;
+  height: 32px;
+  border: 1px solid #1f1a2e;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.menu-item_btn:hover {
+  border-color: #6d28d9;
+  color: #6d28d9;
+}

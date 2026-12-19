@@ -1,0 +1,169 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.header {
+  background: #6d28d9;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.header_inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header_logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.header_logo-img {
+  height: 100px;
+  width: auto;
+  display: block;
+}
+
+.search {
+  flex: 1;
+  max-width: 360px;
+  border-radius: 10px;
+  padding: 8px 12px;
+  background: #ffffff;
+}
+
+.search_input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  background: transparent;
+  color: #1f1a2e;
+}
+
+.header_nav {
+  display: flex;
+  gap: 18px;
+  margin-left: auto;
+}
+
+.header_link {
+  font-size: 14px;
+  color: #ddd6fe;
+}
+
+.header_link:hover {
+  color: #ffffff;
+}
+
+.header_avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #6d28d9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.header_login {
+  font-size: 14px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.header_login:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 220px 1fr 260px;
+  gap: 24px;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px;
+  flex: 1;
+}
+
+.sidebar_title {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.sidebar_nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar_link {
+  font-size: 14px;
+  color: #374151;
+}
+
+.sidebar_link:hover {
+  color: #6d28d9;
+}
+
+.content {
+  min-width: 0;
+}
+
+.cart {
+  border-left: 1px solid #e5e7eb;
+  padding-left: 20px;
+}
+
+.cart_title {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.cart_empty {
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cart-item {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 8px 0;
+}
+
+.cart-item_title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cart-item_price {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.cart-total {
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+.footer {
+  border-top: 1px solid #e5e7eb;
+  padding: 14px 24px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 13px;
+}
