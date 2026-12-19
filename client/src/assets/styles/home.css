@@ -43,6 +43,12 @@
   overflow: hidden;
   min-height: 180px;
   padding: 0 0 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(65, 23, 132, 0.2);
 }
 
 .card_img {
