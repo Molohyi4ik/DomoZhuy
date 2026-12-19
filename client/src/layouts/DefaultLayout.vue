@@ -43,6 +43,8 @@ const cart = useCartStore()
           <div class="cart-total">
             Итого: <strong>{{ cart.totalPrice }} ₽</strong>
           </div>
+
+          <button class="cart_clear" @click="cart.clear()">Очистить</button>
         </div>
       </aside>
     </div>

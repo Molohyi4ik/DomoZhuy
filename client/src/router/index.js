@@ -8,6 +8,7 @@ const routes = [
       { path: '', name: 'home', component: () => import('@/pages/HomePage.vue') },
       { path: 'profile', name: 'profile', component: () => import('@/pages/ProfilePage.vue') },
       { path: 'login', name: 'login', component: () => import('@/pages/LoginPage.vue') },
+      { path: 'register', name: 'register', component: () => import('@/pages/RegisterPage.vue') },
       { path: 'restaurant/:id', name: 'restaurant', component: () => import('@/pages/RestaurantPage.vue') },
       { path: 'shop/:id', name: 'shop', component: () => import('@/pages/HomePage.vue') },
     ],

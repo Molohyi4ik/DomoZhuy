@@ -24,12 +24,12 @@ function submit() {
 
 <template>
   <section class="auth">
-    <h1 class="auth_title">Вход или регистрация</h1>
+    <h1 class="auth_title">Вход</h1>
 
     <form class="auth_card" @submit.prevent="submit">
       <label class="auth_field">
         <span>Номер телефона</span>
-        <input v-model="phone" type="tel" placeholder="+7 999 ..." />
+        <input v-model="phone" type="tel" placeholder="+7 999 123-45-67" />
       </label>
 
       <p v-if="error" class="auth_error">{{ error }}</p>
@@ -37,7 +37,8 @@ function submit() {
       <button class="auth_btn" type="submit">Продолжить</button>
 
       <p class="auth_hint">
-        Если номер новый - аккаунт создастся автоматически.
+        Нет аккаунта?
+        <RouterLink to="/register" class="auth_link">Зарегистрироваться</RouterLink>
       </p>
     </form>
   </section>
