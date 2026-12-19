@@ -32,17 +32,17 @@ function submit() {
     <form class="auth_card" @submit.prevent="submit">
       <label class="auth_field">
         <span>Имя</span>
-        <input v-model="name" type="text" placeholder="Имя Фамилия" />
+        <input v-model="name" type="text" placeholder="Иван Иванов" />
       </label>
 
       <label class="auth_field">
         <span>E-mail</span>
-        <input v-model="email" type="email" placeholder="pochta@example.com" />
+        <input v-model="email" type="email" placeholder="ivan@example.com" />
       </label>
 
       <label class="auth_field">
         <span>Номер телефона</span>
-        <input v-model="phone" type="tel" placeholder="+7 999 ..." />
+        <input v-model="phone" type="tel" placeholder="+7 999 123-45-67" />
       </label>
 
       <label class="auth_field">
