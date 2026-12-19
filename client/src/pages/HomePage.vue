@@ -2,6 +2,7 @@
 import skidki from '@/assets/skidki.png'
 import is_domozhyi from '@/assets/is_domozhyi.png'
 import novinki from '@/assets/novinki.png'
+import ShopCard from '@/components/ShopCard.vue'
 
 const banners = [
   { id: 1, image: skidki },
@@ -62,24 +63,18 @@ const shops = [
 
     <h2 class="section-title">Рестораны</h2>
     <div class="cards">
-      <article v-for="r in restaurants" :key="r.id" class="card">
-        <img :src="r.image" alt="" class="card_img" />
-        <h3>{{ r.title }}</h3>
-
-        <RouterLink v-if="r.id === 3" :to="`/restaurant/${r.id}`" class="card_btn">
-          Перейти
-        </RouterLink>
-        <span v-else class="card_btn card_btn_disabled">Скоро</span>
-      </article>
+      <ShopCard
+        v-for="r in restaurants"
+        :key="r.id"
+        :item="r"
+        :show-link="r.id === 3"
+        :link-to="`/restaurant/${r.id}`"
+      />
     </div>
 
     <h2 class="section-title">Магазины</h2>
     <div class="cards">
-      <article v-for="s in shops" :key="s.id" class="card">
-        <img :src="s.image" alt="" class="card_img" />
-        <h3>{{ s.title }}</h3>
-        <span class="card_btn card_btn_disabled">Скоро</span>
-      </article>
+      <ShopCard v-for="s in shops" :key="s.id" :item="s" />
     </div>
   </section>
 </template>

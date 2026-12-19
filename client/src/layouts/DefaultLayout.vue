@@ -1,42 +1,14 @@
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
-import logo from '@/assets/logo.png'
-import { useAuthStore } from '@/stores/auth'
+import AppHeader from '@/components/AppHeader.vue'
 import { useCartStore } from '@/stores/cart'
 
-const auth = useAuthStore()
 const cart = useCartStore()
 </script>
 
 <template>
   <div class="layout">
-    <header class="header">
-      <div class="header_inner">
-        <RouterLink to="/" class="header_logo">
-          <img :src="logo" alt="ДомоЖуй" class="header_logo-img" />
-        </RouterLink>
-
-        <div class="search">
-          <input type="text" class="search_input" placeholder="Найти в ДомоЖуй" />
-        </div>
-
-        <nav class="header_nav">
-          <RouterLink to="/" class="header_link">Главная</RouterLink>
-          <RouterLink to="/profile" class="header_link">Личный кабинет</RouterLink>
-        </nav>
-
-        <RouterLink v-if="!auth.isAuthenticated" to="/login" class="header_login">
-          Войти
-        </RouterLink>
-
-        <div v-else class="header_avatar">
-          <template v-if="auth.currentUser.name">
-            {{ auth.currentUser.name[0].toUpperCase() }}
-          </template>
-          <template v-else>А</template>
-        </div>
-      </div>
-    </header>
+    <AppHeader />
 
     <div class="page">
       <aside class="sidebar">
